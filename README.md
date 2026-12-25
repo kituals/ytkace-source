@@ -6,4 +6,4 @@ Source URL: https://kituals.github.io/ytkace-source/apps.json
 
 A GitHub Action checks for new releases every 3 hours and regenerates `apps.json`.
 
-_Source last checked: 2026-12-20 06:10 UTC_
+_Source last checked: 2026-12-25 09:17 UTC_
